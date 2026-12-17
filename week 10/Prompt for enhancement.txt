@@ -1,0 +1,156 @@
+# I — INSTRUCTION
+
+I already built the baseline frontend web application for the Resume RAG project using the earlier architecture guide.
+
+Now I want to enhance that existing frontend application for my home assignment.
+
+Please design a complete frontend enhancement architecture in Markdown format.
+
+I want the response to be simple, clean, and easy to follow.
+
+Do not assume I already know:
+- how to extend an existing frontend architecture for new RAG pipeline stages
+- how to structure new UI states for re-ranking, deduplication, and summarization
+- how to organize additional folders, components, and API layers cleanly
+- how to apply organization branding without breaking existing features
+- how to test the full enhanced flow end-to-end
+
+Please decide everything based on my requirement.
+
+Do not generate implementation code.
+
+Generate only:
+- enhancement architecture
+- enhanced frontend flow
+- enhanced UI flow
+- updated folder structure
+- new and updated component planning
+- updated state management planning
+- updated API integration planning
+- branding and UI polish planning
+- phase-wise enhancement implementation
+- end-to-end testing flow
+
+The response should be easy to implement step-by-step.
+
+Do not overcomplicate the explanation.
+
+---
+
+# C — CONTEXT
+
+I already have:
+- backend ingestion and retrieval/search systems
+- a baseline React + TypeScript + Vite + TailwindCSS frontend supporting resume PDF upload, progress/processing/success states, search, candidate results, and candidate details
+
+Now I want to enhance the existing frontend application for the home assignment.
+
+The enhanced frontend should support:
+
+1. Re-ranking of retrieved resumes
+2. Deduplication of repeated results
+3. Summarization of the final results
+4. Complete end-to-end pipeline integration
+5. Clear UI display of all relevant results and pipeline outputs
+6. Organization branding customization (name, logo, brand theme and colours, layout, responsiveness, feedback messages, and organization-specific touches)
+7. Full end-to-end testing of the enhanced application
+
+Existing baseline features (resume upload, upload progress, processing states, ingestion success, search, candidate results, and candidate details) must continue working smoothly.
+
+Technology Stack:
+
+- React
+- TypeScript
+- Vite
+- TailwindCSS
+
+The frontend enhancement should stay clean, modular, and easy to maintain.
+
+---
+
+# E — EXAMPLE
+
+The enhanced search and display flow should work something like this:
+
+Search Query & Options
+      ↓
+Backend Retrieval
+      ↓
+Deduplication (Remove Repeated Resumes)
+      ↓
+Re-ranking (Order Best Matches First)
+      ↓
+Result Summarization (Generate Final Summary)
+      ↓
+Enhanced Candidate Results & Summary View
+      ↓
+Candidate Details View
+
+The enhancement architecture should explain:
+- what new or updated screens and components are needed
+- how the enhanced frontend and UI flow work
+- how API communication handles new or extended responses
+- how state tracks pipeline stages, deduplication/re-ranking info, and summaries
+- how branding themes and feedback messages are applied consistently
+- how folder structure, component responsibilities, loading states, validation, error handling, and end-to-end testing work
+
+---
+
+# P — PERSONA
+
+Act like an experienced frontend architect guiding a developer through a clean, production-ready enhancement of an existing React + TypeScript + Vite + TailwindCSS application.
+
+Keep the explanation:
+- practical
+- simple
+- implementation-oriented
+- beginner friendly
+- cleanly organized
+
+Avoid unnecessary technical complexity.
+
+---
+
+# O — OUTPUT FORMAT
+
+Generate the response in Markdown format.
+
+The response should contain:
+
+1. Enhancement Overview
+2. Enhanced Frontend Flow
+3. Updated Folder Structure
+4. Updated UI Screen Planning
+5. New & Updated Component Planning
+6. Updated State Management Flow
+7. Enhanced Search & Pipeline Flow
+8. Organization Branding & UI Polish Plan
+9. Validation Handling
+10. Error Handling
+11. Loading States
+12. End-to-End Testing Plan
+13. Phase-wise Enhancement Implementation
+14. Final End-to-End Enhanced Flow
+
+Use:
+- markdown headings
+- flow diagrams
+- tables where needed
+- simple explanations
+
+Do not generate implementation code.
+
+---
+
+# T — TASK
+
+Design a complete frontend enhancement architecture for upgrading an existing Resume RAG web application with result deduplication, re-ranking, summarization, complete end-to-end pipeline integration, organization branding, and full end-to-end testing.
+
+The architecture should clearly explain:
+- how to build on top of the existing frontend without breaking current features
+- how deduplicated results, re-ranked order, and final summaries are represented and displayed on the UI
+- how organization branding, responsive layout, and clear feedback messages are integrated
+- how API integration, state management, loading, validation, and error handling work for the enhanced pipeline
+- how to test and roll out the enhancements phase-by-phase
+
+Generate the final frontend enhancement architecture document now.
